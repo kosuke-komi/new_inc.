@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company | NEW Inc.</title>
+    <meta name="description" content="NEW Inc.の会社概要。私たちのビジョンと、会社に関する基本情報をご紹介します。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .company-profile-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 40px;
+        }
+
+        .company-profile-table th,
+        .company-profile-table td {
+            padding: 20px;
+            border-bottom: 1px solid var(--color-border);
+            text-align: left;
+        }
+
+        .company-profile-table th {
+            width: 30%;
+            font-weight: 700;
+            color: var(--color-accent);
+        }
+
+        .vision-section {
+            text-align: center;
+            margin-bottom: 100px;
+        }
+
+        .vision-slogan {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-weight: 700;
+            margin-bottom: 40px;
+            background: linear-gradient(90deg, #FFD700, #FF6B6B, #4ECDC4, #45B7D1, #FFA07A, #FFD700);
+            background-size: 300% 100%;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientShift 8s ease infinite;
+            display: inline-block;
+            line-height: 1.2;
+        }
+
+        .vision-desc {
+            font-size: 1.1rem;
+            line-height: 2.2;
+            color: var(--color-text);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1 class="logo"><a href="index.html">NEW Inc.</a></h1>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#works">Works</a></li>
+                    <li><a href="company.html">COMPANY</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h2 class="page-title">Company</h2>
+                <p class="page-subtitle">私たちについて</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="service-detail-content">
+                    <div class="vision-section">
+                        <h3 class="section-title">Vision</h3>
+                        <div class="vision-content">
+                            <p class="vision-slogan">働くを、新しく。</p>
+                            <p class="vision-desc">
+                                株式会社NEWは夫婦で経営しています。<br>
+                                お互いに会社に勤めながら副業として会社を設立しました。<br>
+                                こんな形がこれからのスタンダートの１つになったら面白い。<br>
+                                そんな想いから設立しました。
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="profile-section">
+                        <h3 class="section-title">Company Profile</h3>
+                        <table class="company-profile-table">
+                            <tr>
+                                <th>会社名</th>
+                                <td>株式会社NEW（NEW Inc.）</td>
+                            </tr>
+                            <tr>
+                                <th>設立</th>
+                                <td>2026年2月</td>
+                            </tr>
+                            <tr>
+                                <th>所在地</th>
+                                <td>新潟県長岡市〇〇町111</td>
+                            </tr>
+                            <tr>
+                                <th>事業内容</th>
+                                <td>Webサイト制作、LP制作、グラフィックデザイン</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p class="copyright">&copy; 2026 NEW Inc. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
